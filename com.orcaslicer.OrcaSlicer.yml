@@ -150,12 +150,12 @@ modules:
       - /libpython/include
     sources:
       # OrcaSlicer source tree (provides deps/ cmake files, patches, bundled sources)
-      # Pinned to release/v2.5.4 @ 74449c7, the 2.5.4 release, which marks
-      # 2.5.4 as stable in the metainfo.
+      # Pinned to release/v2.5.5 @ 3c88cf7, the 2.5.5 release, which marks
+      # 2.5.5 as stable in the metainfo.
       - &orcaslicer-git
         type: git
         url: https://github.com/OrcaSlicer/OrcaSlicer.git
-        commit: 74449c731fb5ebcbb13dd950aa2016feef83a76c
+        commit: 3c88cf761ea11187b6b7fb48b2e0dd85ddf8a49a
 
       # ---------------------------------------------------------------
       # Pre-downloaded dependency archives
